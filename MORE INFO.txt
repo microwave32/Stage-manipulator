@@ -1,0 +1,14 @@
+STAGETRELLIS — MORE INFO
+
+BETA NOTICE
+StageTrellis is currently in beta. It may contain bugs, interruptions, incomplete features, or unexpected behavior. It has not been tested with every computer, browser, ATEM, camera, or production setup.
+
+Please check your equipment and settings before relying on the program during a live production. You are responsible for deciding whether it is appropriate for your use.
+
+USE AT YOUR OWN RISK
+By downloading, installing, or using StageTrellis, you acknowledge that it is beta software and accept the risks of using it. To the extent permitted by applicable law, we are not liable for loss, damage, or other consequences arising from use of, inability to use, or reliance on this program.
+
+Nothing in this notice excludes or limits any rights or liabilities that applicable law does not allow to be excluded or limited. StageTrellis also asks users to actively accept the Terms of Use before loading the app and records the terms version and acceptance time locally in the browser. This record does not identify the person who clicked, is not sent to us, and cannot guarantee that a disclaimer is enforceable in every location.
+
+PROGRAM CREDIT
+We created and maintain StageTrellis. Our credit applies only to this program and does not claim authorship or credit for any other program or for third-party libraries, brands, devices, or media; those remain with their respective owners.

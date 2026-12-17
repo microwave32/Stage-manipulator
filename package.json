@@ -1,0 +1,18 @@
+{
+  "name": "stagetrellis",
+  "version": "0.8.0",
+  "description": "StageTrellis: all-in-one control hub for church video services (ATEM switcher, multiview, cameras, PTZ). Runs locally and opens in your browser.",
+  "main": "server/server.js",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server/server.js",
+    "start:lan": "node server/server.js --lan",
+    "test": "node --test test/core.test.js test/server.test.js test/cameras.test.js test/virtual.test.js test/terms-gate.test.js"
+  },
+  "dependencies": {
+    "atem-connection": "^3.0.0"
+  }
+}
